@@ -1,0 +1,14 @@
+<script>
+    function sumarDigitos(numero) {
+    let suma = 0;
+    while (numero > 0) {
+        suma += numero % 10;
+        numero = Math.floor(numero / 10);
+    }
+    return suma;
+}
+
+console.log(sumarDigitos(1956))  
+console.log(sumarDigitos(12643))   
+
+</script>

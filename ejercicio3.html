@@ -1,0 +1,12 @@
+<script>
+function esPalindromo(texto) {
+  
+  const limpio = texto.toLowerCase().replace(/[\s\W_]/g, '');
+  
+    const invertido = limpio.split('').reverse().join('');
+    return limpio === invertido;
+}
+console.log(esPalindromo("radar")); 
+console.log(esPalindromo("anita lava la tina")); 
+console.log(esPalindromo("chao")); 
+</script>
