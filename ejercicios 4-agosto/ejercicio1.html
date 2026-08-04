@@ -1,0 +1,18 @@
+<script>
+  function contarVocales(texto) {
+    let contador = 0;
+    const textoMinuscula = texto.toLowerCase();
+    
+    for (let i = 0; i < textoMinuscula.length; i++) {
+        let c = textoMinuscula[i];
+        if (c === 'a' || c === 'e' || c === 'i' || c === 'o' || c === 'u') {
+            contador++;
+        }
+    }
+    
+    return contador;
+}
+
+console.log(contarVocales("Hola emmanuel tengo 17 años")); 
+    
+</script>

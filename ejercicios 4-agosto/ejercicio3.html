@@ -1,0 +1,34 @@
+<script>
+    function fibonacci(cantidad) {
+  const serie = [];
+ 
+ 
+  if (cantidad <= 0) {
+    return serie;
+  } else if (cantidad === 1) {
+    serie.push(0);
+    return serie;
+  }
+ 
+  let anterior = 0;
+  let actual = 1;
+ 
+  serie.push(anterior);
+ 
+  for (let i = 1; i < cantidad;) {
+ 
+    serie.push(actual);
+ 
+    
+    let siguiente = anterior + actual;
+    anterior = actual;
+    actual = siguiente;
+  }
+}
+
+ 
+  
+console.log(fibonacci(1));  
+console.log(fibonacci(5));  
+console.log(fibonacci(10)); 
+</script>
